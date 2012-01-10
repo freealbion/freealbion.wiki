@@ -1,1 +1,3 @@
-To be completed.
+<br>
+The subfiles in SONGS0.XLD are in the XMidi IFF file format (see "link":http://rewiki.regengedanken.de/wiki/.IFF#Known_IFF_file_formats).
+<br>
