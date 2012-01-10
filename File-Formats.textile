@@ -36,7 +36,7 @@ h2. Files
 | |"ITEMLIST":ITEMLIST|item properties|
 | |"ITEMNAME":ITEMNAME|item names|
 ||||
-| _Language_ |||
+| _"Language/Texts":Text-Format_ |||
 | |"EVNTTXT":EVNTTXT|event texts|
 | |"FLICS":FLICS|movies/flcs|
 | |"MAPTEXT":MAPTEXT|map texts|
