@@ -15,7 +15,7 @@ h2. Files
 | |"3DWALLS":3DWALLS|wall textures|
 | |"AUTOGFX":AUTOGFX|automap/overview map graphics|
 | |"LABDATA":LABDATA|misc 3D map settings, texture -> tile# mapping|
-| |"MAPDATA":MAPDATA-(3D)|actual map data|
+| |MAPDATA "2D":MAPDATA-(2D) / "3D":MAPDATA-(3D)|actual map data|
 ||||
 | _Character/Monster Graphics_ |||
 | |"MONGFX":MONGFX|combat monster 3D graphics|
