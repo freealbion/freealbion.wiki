@@ -1,5 +1,4 @@
 h2. header 
- * 10 bytes
 
 | *Offset* | *Length* | *Name* | *Description* |
 |0|1| ceiling | 0x01 - 0x03 = no ceiling / 0x04 - 0x05 (0xFF?) = ceiling |
