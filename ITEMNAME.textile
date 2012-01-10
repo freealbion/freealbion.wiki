@@ -1,1 +1,7 @@
-To be completed.
+This contains the item names for all three languages.
+Item names are stored in consecutive order (60 bytes per item):
+
+| *Offset* | *Length* | *Description* |
+|0|20|German item name|
+|20|20|English item name|
+|40|20|French item name|
