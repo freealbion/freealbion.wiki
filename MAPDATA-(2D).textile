@@ -24,7 +24,7 @@ h2. map data
 |12 bit|12 bit| underlay | underlay id |
 
 h2. Map Events
- * see "Map Events":Map Events
+ * see "Map Events":Map-Events
 
 h2. NPC/monster position structure 
  * see "MAPDATA3D NPC/monster_position_structure":MAPDATA-(3D)#NPC/monster_position_structure
