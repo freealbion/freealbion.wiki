@@ -29,7 +29,7 @@ h2. NPC/monster data
 |7|1| movement type | movement type:
  * bit 1/2: if bit 1 and/or 2 are set: random; if neither is set: use a 0x900 byte structure containing positioning data
  * bit 3: follows party
- * actual data: "MAPDATA3D#NPC/monster_position_structure":MAPDATA3D#NPC/monster_position_structure |
+ * actual data: "MAPDATA3D NPC/monster_position_structure":MAPDATA-(3D)#NPC/monster_position_structure |
 |8|2| unknown2 | unknown |
 
 h2. actual map data 
@@ -41,8 +41,8 @@ h2. actual map data
 |1|1| floor id | floor id |
 |2|1| ceiling id | ceiling id|
 
-h2. map events 
- * see "mapevents":mapevents
+h2. Map Events
+ * see "Map Events":Map-Events
 
 h2. NPC/monster position structure 
  * note: these correspond directly with "NPC/monster events" (first event entry ^= first position structure entry)
