@@ -1,5 +1,4 @@
 h2. Header 
- * 10 bytes
 
 |*Offset*|*Length*|*Name*|*Description*|
 |0|1| unknown1 | Switch for wait/rest, light-environment, NPC converge range, possibly more |
@@ -14,7 +13,7 @@ h2. Header
 |9|1| unknown2 | unknown |
 
 h2. NPC/monster data 
- * see "MAPDATA3D#NPC/monster_data":MAPDATA3D#NPC/monster_data
+ * see "MAPDATA3D NPC/monster_data":MAPDATA-(3D)#NPC/monster_data
 
 h2. map data 
  * 3 bytes per tile
@@ -24,11 +23,11 @@ h2. map data
 |0|12 bit| overlay | overlay id |
 |12 bit|12 bit| underlay | underlay id |
 
-h2. map events 
- * see "mapevents":mapevents
+h2. Map Events
+ * see "Map Events":Map Events
 
 h2. NPC/monster position structure 
- * see "MAPDATA3D#NPC/monster_position_structure":MAPDATA3D#NPC/monster_position_structure
+ * see "MAPDATA3D NPC/monster_position_structure":MAPDATA-(3D)#NPC/monster_position_structure
 
 h2. Active map events 
  * 2 bytes per event
