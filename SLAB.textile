@@ -1,1 +1,2 @@
-To be completed.
+This is a 360x240 indexed image. It is used as the background of the main menu and setup.
+Like "other global images":ITEMGFX it is indexed against PALETTE.000 (colors 192 - 255).
