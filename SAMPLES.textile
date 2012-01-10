@@ -1,1 +1,6 @@
-To be completed.
+<br>
+SAMPLES0.XLD, SAMPLES1.XLD and SAMPLES2.XLD contain all sound effects that are either triggered by the player or events.
+Some examples are the door sounds, switch sounds, monster sounds and spell sounds.
+The samples are stored as raw audio files without any header.
+The format is 11025 Hz, single channel, 8-bit PCM, the same as encountered in WAVELIB0.XLD (which on the contrary _does_ have headers).
+<br>
