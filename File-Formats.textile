@@ -3,9 +3,9 @@ h2. Files
 | *affiliation* | *XLD/DAT File* | *Description* |
 | _2D-Map_ |||
 | |"BLKLIST":BLKLIST|block list|
-| |"ICONGFX":ICONGFX|tilesets|
 | |"ICONDAT":ICONDAT|tileset tiles -> tile# mapping|
-| |"MAPDATA":MAPDATA|actual "2D":MAPDATA-(2D) and "3D":MAPDATA-(3D) map data|
+| |"ICONGFX":ICONGFX|tilesets|
+| |"MAPDATA":MAPDATA-(2D)|actual map data|
 ||||
 | _3D-Map_ |||
 | |"3DBCKGR":3DBCKGR|3D backgrounds|
@@ -13,9 +13,9 @@ h2. Files
 | |"3DOBJEC":3DOBJEC|object textures|
 | |"3DOVERL":3DOVERL|overlay textures|
 | |"3DWALLS":3DWALLS|wall textures|
-| |"LABDATA":LABDATA|misc 3D map settings, texture -> tile# mapping|
 | |"AUTOGFX":AUTOGFX|automap/overview map graphics|
-| |"MAPDATA":MAPDATA|actual "2D":MAPDATA-(2D) and "3D":MAPDATA-(3D) map data|
+| |"LABDATA":LABDATA|misc 3D map settings, texture -> tile# mapping|
+| |"MAPDATA":MAPDATA-(3D)|actual map data|
 ||||
 | _Character/Monster Graphics_ |||
 | |"MONGFX":MONGFX|combat monster 3D graphics|
