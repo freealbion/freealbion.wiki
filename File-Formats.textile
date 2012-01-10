@@ -1,0 +1,81 @@
+
+h2. Files 
+
+| *affiliation* | *XLD/DAT File* | *Description* |
+| _3D-Map_ |||
+| |"3DBCKGR":3DBCKGR|3D backgrounds|
+| |"3DFLOOR":3DFLOOR|floor/ceiling textures|
+| |"3DOBJEC":3DOBJEC|object textures|
+| |"3DOVERL":3DOVERL|overlay textures|
+| |"3DWALLS":3DWALLS|wall textures|
+| |"LABDATA":LABDATA|misc 3D map settings, texture -> tile# mapping|
+| |"AUTOGFX":AUTOGFX|automap/overview map graphics|
+| |"MAPDATA":MAPDATA|actual "2D":MAPDATA2D and "3D":MAPDATA3D map data|
+||||
+| _2D-Map_ |||
+| |"ICONGFX":ICONGFX|tilesets|
+| |"ICONDAT":ICONDAT|tileset tiles -> tile# mapping|
+| |"MAPDATA":MAPDATA|actual "2D":MAPDATA2D and "3D":MAPDATA3D map data|
+||||
+| _Item_ |||
+| |"ITEMGFX":ITEMGFX|item graphics|
+| |"ITEMLIST":ITEMLIST|item properties|
+| |"ITEMNAME":ITEMNAME|item names|
+||||
+| _Misc_ |||
+| |"SAVEGAME":SAVEGAME|savegame|
+| |"BLKLIST":BLKLIST|block list|
+| |"COMBACK":COMBACK|combat backgrounds|
+| |"COMGFX":COMGFX|combat graphics|
+| |"EVNTSET":EVNTSET|event sets|
+| |"FBODPIX":FBODPIX|full body pictures (char screen)|
+| |"FONTS":FONTS|fonts|
+| |"MONCHAR":MONCHAR|monster properties|
+| |"MONGFX":MONGFX|combat monster 3D graphics|
+| |"MONGRP":MONGRP|monster group layouts|
+| |"NPCGR":NPCGR|npc 2D graphics (interior/big)|
+| |"NPCKL":NPCKL|npc 2D graphics (exterior/small)|
+| |"PALETTE":PALETTE|palettes|
+| |"PARTGR":PARTGR|party 2D graphics (interior/big)|
+| |"PARTKL":PARTKL|party 2D graphics (exterior/small)|
+| |"PICTURE":PICTURE|"cut-scene" pictures|
+| |"SAMPLES":SAMPLES|audio samples|
+| |"SCRIPT":SCRIPT|scripts|
+| |"SLAB":SLAB|background image (setup?)|
+| |"SMLPORT":SMLPORT|npc/party avatars|
+| |"SONGS":SONGS|songs|
+| |"SPELLDAT":SPELLDAT|spell properties|
+| |"TACTICO":TACTICO|combat graphics (tactical board)|
+| |"TRANSTB":TRANSTB|transparency tables|
+| |"WAVELIB":WAVELIB|additional audio samples|
+||||
+| _Language_ |||
+| |"EVNTTXT":TEXT_FORMAT|event texts|
+| |"FLICS0":FLICS|movies/flcs|
+| |"MAPTEXT":TEXT_FORMAT|map texts|
+| |"SYSTEXTS":SYSTEXTS|system texts|
+| |"WORDLIS":WORDLIS|word list|
+||||
+| _Initial_ |||
+| |"AUTOMAP":AUTOMAP|automap "uncovered" bitset|
+| |"CHESTDT":CHESTDT|chest items|
+| |"MERCHDT":MERCHDT|merchant items|
+| |"NPCCHAR":NPCCHAR|npc properties|
+| |"PRTCHAR":PRTCHAR|party properties|
+
+h2. XLD Archives 
+
+The XLD file format is an uncompressed container format for the game resources. 
+
+| *Offset* | *Length* | *Name* | *Description* |
+|0|4|magic|Magic number. The file signature (XLD0).|
+|4|1|unknown||
+|6|2|entries|The number of objects stored within the archive.|
+|9|entries `*` 4|lengths|A list of long integers (4 bytes) which contains the length of the stored object.|
+|10|*|DATA|Binary data for the stored files.|
+
+The rest of the file contains the stored objects, one after another.
+
+h2. Intro Video 
+
+The introduction video is encoded as a "Rad Game Tools":http://www.radgametools.com/ Smacker video. The playback software for this is commercially licensed however there is an open source implementation in the "ScummVM":http://www.scummvm.org/ project.
