@@ -1,4 +1,3 @@
-
 h2. event header 
  * first word: #"positionless"/automatically executed events (== auto events)
  * for #auto events:
@@ -100,6 +99,15 @@ byte 3: text "BLOK" clicked (if byte 01=08)
 Word 6: word id (if byte 01=00) / text id (if byte 01=08) / item id (if byte 01=2E/2F/30/36)
 </code></pre>
 
+h3. Change icon
+ * make in-game changes to various settings ? (far from complete)
+
+<pre><code>
+byte 1: # in mapdata NPC-list (only if byte 4=0x05 ?)
+byte 4: 0x05 = change NPC movement type
+word 6: new value (only if byte 4=0x05 ?)
+</code></pre>
+
 h3. Chest 
  * opens the chest screen
 
@@ -122,6 +130,7 @@ h3. Modify
  * make in-game changes to events
 
 <pre><code>byte 1: modify type (00=set temporary switch, 01=disable event chain)
+byte 2: value for switch, either 0 or 1 (only for modify type 00)
 byte 3: chain number (only for modify type 01)
 word 6: switch id (only for modify type 00)
 </code></pre>
