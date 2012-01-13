@@ -135,6 +135,19 @@ byte 3: chain number (only for modify type 01)
 word 6: switch id (only for modify type 00)
 </code></pre>
 
+h3. Place action
+ * initiates merchant interaction
+
+<pre><code>
+byte 1: action type (00=Trainer, 01=Healer, 02=Remove diseases, 03=Remove cursed objects, 04=Identify item, 05=Recharge item, 06=Hotel, 07=Trader(buy and sell), 08=Food, 09=Trader(buy only), 0B=Spells, 0C=Repair)
+byte 2: Message upon starting the interaction
+byte 3: Message to confirm payment
+byte 4: Message after payment
+byte 5: Skill type (if byte 1=00) / Required spell class (if byte 1=0B)
+word 6: Price percentage / Price per ration / Price per skill point / etc.
+word 8: Merchant data (if byte 1=07 or 09)
+</code></pre>
+
 h3. Query 
  * a conditional check for event branching
 
