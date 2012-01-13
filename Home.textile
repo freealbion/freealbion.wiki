@@ -1,6 +1,6 @@
 Welcome to the Freealbion Wiki!
 
-You've probably come here to learn about the Albion file formats: "File-Formats":File-Formats
+You've probably come here to learn about the Albion file formats: "File-Formats":/File-Formats
 If you have a GitHub account and you know what you're doing, feel free to edit the wiki.
 
 For discussion, please visit the "Forum":http://albion2.org/board/viewforum.php?f=22 or "IRC channel":http://albion2.org/#menu_irc.
