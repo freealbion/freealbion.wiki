@@ -73,7 +73,7 @@ h2. Walls
 |4|2|texture number|texture number (-> "3DWALLS":3DWALLS)|
 |6|1|animations|#animations|
 |7|1|autogfx type|-> "AUTOGFX":AUTOGFX|
-|8|1|palette|palette|
+|8|1|palette|palette (only used when it's a transparent wall)|
 |9|1|unknown|-|
 |10|2|texture width|texture width|
 |12|2|texture height|texture height|
