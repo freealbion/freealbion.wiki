@@ -8,7 +8,7 @@ h2. Header
 |2|1|camera height|height/y-offset of the camera/player on the map|
 |3|1|camera target height|camera look-at value?|
 |4|2|unknown|-|
-|6|1|background|background of the map|
+|6|1|background|background of the map (-> "3DBCKGR":3DBCKGR)|
 |7|3|unknown|-|
 |10|1|fog distance|amount of tiles when the fog starts (should be lower than _max visible tiles_)|
 |11|13|unknown|-|
@@ -27,7 +27,8 @@ h2. Objects
 * Note: the amount of sub-objects is always 8, but not all are used!
 
 |*Offset*|*Length*|*Name*|*Description*|
-|0|2|autogfx type|-> "AUTOGFX":AUTOGFX|
+|0|1|autogfx type|-> "AUTOGFX":AUTOGFX|
+|1|1|0x00|0x00|
 |*Sub-Objects* (amount: 8, length 8 bytes):|
 |i*8 + 0|2|x-offset|x-offset or position on a tile|
 |i*8 + 2|2|y-offset|y-offset or position on a tile|
@@ -63,7 +64,27 @@ h2. Object Info (additional/actual object data)
 
 h2. Walls
 * First 2 bytes: amount of wall entries
-* Length: 2 + #walls * 16 bytes
+* Length: 2 + #walls * 16 bytes + #overlays * 12 bytes
 
 |*Offset*|*Length*|*Name*|*Description*|
+|0|1|type|type (&0x4: flag: write overlay 0x00 bytes; &0x20: alpha-tested; &0x40: transparent)|
+|1|3|collision|collision data|
+|4|2|texture number|texture number (-> "3DWALLS":3DWALLS)|
+|6|1|animations|#animations|
+|7|1|autogfx type|-> "AUTOGFX":AUTOGFX|
+|8|1|palette|palette|
+|9|1|unknown|-|
+|10|2|texture width|texture width|
+|12|2|texture height|texture height|
+|14|2|overlay count|amount of overlays|
 
+h3. Walls Overlays
+
+|*Offset*|*Length*|*Name*|*Description*|
+|0|2|texture number|texture number (-> "3DOVERL":3DOVERL)|
+|2|1|animations|#animations|
+|3|1|write zero|write 0x00 bytes? (0: yes, else: no)|
+|4|2|y-offset|y-offset on the wall texture|
+|6|2|x-offset|x-offset on the wall texture|
+|8|2|texture width|texture width|
+|10|2|texture height|texture height|
