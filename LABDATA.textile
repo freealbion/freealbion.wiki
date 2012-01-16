@@ -38,6 +38,7 @@ h2. Objects
 h2. Floor/Ceiling
 * First 2 bytes: amount of floor/ceiling entries
 * Length: 2 + #floors/ceilings * 10 bytes
+* Note: the texture size of all floors/ceilings is 64*64 px
 
 |*Offset*|*Length*|*Name*|*Description*|
 |0|3|collision|collision data|
