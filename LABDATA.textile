@@ -1,1 +1,44 @@
-To be completed.
+h2. Header
+* Length: 38 bytes
+
+|*Offset*|*Length*|*Name*|*Description*|
+|0|1|unknown|-|
+|1|1|map scale #1|influences the x/y scaling of the map tiles/textures
+(TODO: figure out how it actually influences the scale)|
+|2|1|camera height|height/y-offset of the camera/player on the map|
+|3|1|camera target height|camera look-at value?|
+|4|2|unknown|-|
+|6|1|background|background of the map|
+|7|3|unknown|-|
+|10|1|fog distance|amount of tiles when the fog starts (should be lower than _max visible tiles_)|
+|11|13|unknown|-|
+|24|1|max light strength|max light strength|
+|25|1|unknown|-|
+|26|1|map scale #2|influences the x/y scaling of the map tiles/textures (-> map scale #1)|
+|27|3|unknown|-|
+|30|1|max visible tiles|viewing distance / how many tiles the player can see|
+|31|3|unknown|-|
+|34|1|lighting|lighting?|
+|35|3|unknown|-|
+
+h2. Objects
+* First 2 bytes: amount of object entries
+* Length: 2 + #objects * 66 bytes
+* Note: the amount of sub-objects is always 8, but not all are used!
+
+|*Offset*|*Length*|*Name*|*Description*|
+|0|2|autogfx type|-> "AUTOGFX":AUTOGFX|
+|*Sub-Objects* (amount: 8, length 8 bytes):|
+|i*8 + 0|2|x-offset|x-offset or position on a tile|
+|i*8 + 2|2|y-offset|y-offset or position on a tile|
+|i*8 + 4|2|z-offset|z-offset or position on a tile|
+|i*8 + 6|2|object info number|object info number (if 0: empty/ignore sub-object)|
+
+h2. Floor/Ceiling
+* First 2 bytes: amount of floor/ceiling entries
+
+h2. Object Info (additional/actual object data)
+* First 2 bytes: amount of object info entries
+
+h2. Walls
+* First 2 bytes: amount of wall entries
