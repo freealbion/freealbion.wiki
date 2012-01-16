@@ -1,1 +1,23 @@
-To be completed.
+h2. AUTOGFX Types
+
+|*#*|*Name*|
+|0|unused|
+|1|Normal / no type|
+|2|Riddle-mouth|
+|3|Teleporter|
+|4|Spinner|
+|5|Trap|
+|6|Trap door|
+|7|Special|
+|8|Monster|
+|9|Closed door|
+|10|Open door|
+|11|Merchant|
+|12|Tavern|
+|13|Closed chest|
+|14|Exit|
+|15|Open chest|
+|16|Trash heap|
+|17|Person|
+|18|Goto-point|
+|19|Event|
