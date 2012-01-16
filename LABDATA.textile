@@ -65,6 +65,7 @@ h2. Object Info (additional/actual object data)
 h2. Walls
 * First 2 bytes: amount of wall entries
 * Length: 2 + #walls * 16 bytes + #overlays * 12 bytes
+* Note: each wall is directly followed by its overlay data
 
 |*Offset*|*Length*|*Name*|*Description*|
 |0|1|type|type (&0x4: flag: write overlay 0x00 bytes; &0x20: alpha-tested; &0x40: transparent)|
