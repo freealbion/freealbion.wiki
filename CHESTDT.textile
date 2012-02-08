@@ -1,1 +1,4 @@
-To be completed.
+These are used to store the contents of every in-game chest.
+Structurally the files are largely similar to the "MERCHDT":MERCHDT: 24 item slots represented by 6 byte entries.
+The exception is that there are 4 extra bytes near the end of the file, used for gold (2 bytes; divide value by 10) and rations (2 bytes).
+Thus the total file size is 148 bytes.
