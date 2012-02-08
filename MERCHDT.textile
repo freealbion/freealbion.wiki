@@ -1,1 +1,4 @@
-To be completed.
+Each file contains the 24 slots of a merchant's inventory (6 on a single row, 4 rows).
+6 bytes per item results in a total file size of 144 bytes.
+The items are listed from left-to-right, top-to-bottom.
+Item structure is the same as in the "character data":PRTCHAR.
