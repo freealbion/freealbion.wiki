@@ -120,3 +120,13 @@ h1. Party character data
 |784|6| Feet equipment slot |
 |790|6| Right finger equipment slot |
 |796|144| 24 Backpack item slots (l-to-r, t-to-b) |
+
+h3. Structure of item entries
+ * used for both equipment and backpack slots
+
+| *Offset* | *Length* | *Description* |
+|0|1| Amount of same item |
+|1|1| Charges left (only for magical items) |
+|2|1| Current enchantments (only for magical items) |
+|3|1| Switch for extra info (01), broken (02) and cursed (04) items |
+|4|2| Item "ID number":ITEMLIST |
