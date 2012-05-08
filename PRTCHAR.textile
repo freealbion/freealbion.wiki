@@ -83,9 +83,8 @@ h1. Party character data
 |202|2| Life points current |
 |204|2| Life points maximum |
 |206|2| Unknown |
-|208|2| Unknown |
-|210|2| Spell points current |
-|212|2| Spell points maximum |
+|208|2| Spell points current |
+|210|2| Spell points maximum |
 |214|2| Base protection |
 |216|2| Unknown |
 |218|2| Base damage |
