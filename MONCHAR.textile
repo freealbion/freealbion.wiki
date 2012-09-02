@@ -1,4 +1,4 @@
-Monster data is virtually identical to PRTCHAR except each monster takes 1214 bytes with the extra battle frame data at the end. While all monsters have data such as gender, language and other details set, it does not affect the game in any noticable way.
+Monster data is virtually identical to PRTCHAR except each monster takes 1214 bytes with the extra battle frame data at the end. While all monsters have data such as gender, language and other "useless" details set, it does not affect the game in any noticable way.
 
 | *Offset* | *Length* | *Description* |
 |0|1| Possibly type ? (0=party, 1=npc, 2=monster) |
