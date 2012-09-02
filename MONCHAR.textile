@@ -80,10 +80,10 @@ Monster data is virtually identical to PRTCHAR except each monster takes 1214 by
 |144|2| Unknown |
 |146|2| Lockpicking current |
 |148|2| Lockpicking maximum |
-|150|52| Unused |
+|150|52| Unknown |
 |202|2| Life points current |
 |204|2| Life points maximum |
-|206|2| Unused |
+|206|2| Unknown |
 |208|2| Spell points current |
 |210|2| Spell points maximum |
 |212|2| Unknown |
