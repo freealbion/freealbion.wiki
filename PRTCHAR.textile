@@ -10,7 +10,7 @@ h1. Party character data
 |6|1| Unknown |
 |7|1| Unknown |
 |8|1| Languages |
-|9|1| Unknown |
+|9|1| Sprite |
 |10|1| Portrait |
 |11|1| Unknown |
 |12|1| Unknown |
