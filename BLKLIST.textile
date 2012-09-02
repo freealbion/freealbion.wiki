@@ -1,1 +1,14 @@
-To be completed.
+This file contains a collection of 2D map objects built from individual 16x16 tiles from ICONDAT file.
+Each of the 11 entries in the file corresponds to which of the game's tilesets an object belongs to.
+
+Format
+<pre><code>
+Byte X-tiles
+Byte Y-tiles
+For X-tiles
+   For Y-tiles
+      Tile ID (12-bit variable for back-layer ID# and over-layer ID#)
+   Next Y-tiles
+Next X-tiles
+*Next obj*
+</code></pre>
