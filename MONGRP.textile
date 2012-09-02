@@ -4,4 +4,3 @@ Position of monsters are determined by order in file.
 
 Format<pre><code>Byte Monster ID
 Byte Unused?</code></pre>Repeat 18 times for all potential monsters in encounter
-Next encounter/entry
