@@ -2,5 +2,5 @@ This file contains a list of all possible monster encounters. Each entry has a f
 There are 18 "slots" where monsters can be spawned in battle. So each monster takes 2 bytes (18*2 = 36)
 Position of monsters are determined by order in file.
 
-Format<pre><code>Byte Monster ID
+Format<pre><code>Byte Monster ID (→ MONCHAR)
 Byte Unused?</code></pre>Repeat 18 times for all potential monsters in encounter
