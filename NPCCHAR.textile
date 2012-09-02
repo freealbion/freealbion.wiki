@@ -1,1 +1,3 @@
-To be completed.
+h1. Non-playable character data
+
+In principle identical to PRTCHAR format, except each NPC takes 742 bytes and their sprite is determined in map-data unlike PRTCHAR.
