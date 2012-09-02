@@ -2,8 +2,7 @@ This file contains a collection of 2D map objects built from individual 16x16 ti
 Each of the 11 entries in the file corresponds to which of the game's tilesets an object belongs to.
 
 Format
-<pre><code>
-Byte X-tiles
+<pre><code>Byte X-tiles
 Byte Y-tiles
 For X-tiles
    For Y-tiles
