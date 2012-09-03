@@ -19,8 +19,8 @@ h1. Party character data
 |15|1| Unknown |
 |16|1| Unknown |
 |17|1| Combat action points |
-|18|2| Event set |
-|20|2| Another event set |
+|18|2| Event set (dialogue options) |
+|20|2| Event set (WORD explanations and item presentation effects) |
 |22|2| Training points |
 |24|2| Gold |
 |26|2| Rations |
