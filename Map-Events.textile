@@ -127,13 +127,51 @@ word 6: map id/number
 </code></pre>
 
 h3. Modify 
- * make in-game changes to events
+ * make in-game changes to a variety of things
 
-<pre><code>byte 1: modify type (00=set temporary switch, 01=disable event chain)
-byte 2: value for switch, either 0 or 1 (only for modify type 00)
-byte 3: chain number (only for modify type 01)
-word 6: switch id (only for modify type 00)
-</code></pre>
+| *Byte 1* | *Value* | *Description* |
+| 0x00 || set temporary switch |
+||Byte 2| switch value |
+||Word 6| switch id |
+||||
+| 0x01 || disable event chain |
+||Byte 2| always 1? |
+||Byte 3| chain number |
+||||
+| 0x04 || activate \ deactivate NPC |
+||Byte 2| 0=activate 1=deactivate |
+||Byte 3| map NPC id |
+||||
+| 0x05 || add party member |
+||Byte 2| unknown  |
+||Word 6| party member id |
+||||
+| 0x06 || add \ remove item from inventory |
+||Byte 2| 0=empty 1=fill 2=unknown 3=set amount 4=add 5=sub 6=add% 7=sub% |
+||Byte 3| amount |
+||Word 6| item id |
+||||
+| 0x0b || sets map lighting |
+||Byte 2| unknown|
+||Word 6| 0=normal 1=need torch 2=fade from black |
+||||
+| 0x0f || change party gold |
+||Byte 2| 0=empty 1=fill 2=unknown 3=set amount 4=add 5=sub 6=add% 7=sub% |
+||Word 6| amount |
+||||
+| 0x10 || change party rations |
+||Byte 2| 0=empty 1=fill 2=unknown 3=set amount 4=add 5=sub 6=add% 7=sub% |
+||Word 6| amount |
+||||
+| 0x1a || sets party leader |
+||Byte 2| unknown |
+||Word 6| party member id |
+||||
+| 0x1c || create \ set ticker |
+||Byte 2| 0=null 1=max 2=unknown 3=set tick, 4=Add, 5=Sub, 6=Add %, 7=Sub % |
+||Byte 3| amount |
+||Word 6| ticker id |
+||||
 
 h3. Place action
  * initiates merchant interaction
