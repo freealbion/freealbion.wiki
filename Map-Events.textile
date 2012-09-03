@@ -151,11 +151,11 @@ h3. Modify
 ||Byte 3| amount |
 ||Word 6| item id |
 ||||
-| 0x0b || sets map lighting |
+| 0x0B || sets map lighting |
 ||Byte 2| unknown|
 ||Word 6| 0=normal 1=need torch 2=fade from black |
 ||||
-| 0x0f || change party gold |
+| 0x0F || change party gold |
 ||Byte 2| 0=empty 1=fill 2=unknown 3=set amount 4=add 5=sub 6=add% 7=sub% |
 ||Word 6| amount |
 ||||
@@ -163,11 +163,11 @@ h3. Modify
 ||Byte 2| 0=empty 1=fill 2=unknown 3=set amount 4=add 5=sub 6=add% 7=sub% |
 ||Word 6| amount |
 ||||
-| 0x1a || sets party leader |
+| 0x1A || sets party leader |
 ||Byte 2| unknown |
 ||Word 6| party member id |
 ||||
-| 0x1c || create \ set ticker |
+| 0x1C || create \ set ticker |
 ||Byte 2| 0=null 1=max 2=unknown 3=set tick 4=Add 5=Sub 6=Add% 7=Sub% |
 ||Byte 3| amount |
 ||Word 6| ticker id |
