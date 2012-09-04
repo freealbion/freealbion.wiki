@@ -115,7 +115,7 @@ h3. Chest
 byte 2: key item id
 byte 4: closed message id
 byte 5: opened message id
-word 6: chest id
+word 6: chest id (→ CHESTDT#.XLD)
 word 8: event used for traps?
 </code></pre>
 
