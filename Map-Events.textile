@@ -235,7 +235,7 @@ h3. Query
 ||Word 8| FALSE event |
 ||next e| TRUE event |
 ||||
-| 0x06 || check party inv for item presence |
+| 0x06 || check party inventory for item |
 ||Byte 2| unknown (check method? this affects TRUE\FALSE outcome) |
 ||Byte 3| Minimum amount? |
 ||Word 6| item id |
