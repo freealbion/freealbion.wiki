@@ -100,13 +100,7 @@ Word 6: word id (if byte 01=00) / text id (if byte 01=08) / item id (if byte 01=
 </code></pre>
 
 h3. Change icon
- * make in-game changes to various settings ? (far from complete)
-
-<pre><code>
-byte 1: # in mapdata NPC-list (only if byte 4=0x05 ?)
-byte 4: 0x05 = change NPC movement type
-word 6: new value (only if byte 4=0x05 ?)
-</code></pre>
+ * make in-game changes to various graphics and NPCs
 
 | *Byte 4* | *Value* | *Description* |
 | 0x00 || change back-layer tile |
