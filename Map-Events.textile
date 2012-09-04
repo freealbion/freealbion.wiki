@@ -99,6 +99,29 @@ byte 3: text "BLOK" clicked (if byte 01=08)
 Word 6: word id (if byte 01=00) / text id (if byte 01=08) / item id (if byte 01=2E/2F/30/36)
 </code></pre>
 
+h3. Datachange
+ * make in-game changes to party
+
+| *Byte 1* | *Value* | *Description* |
+| 0x01 || change health |
+||Byte 2| mode (0=kill 1=fill 2=? 3=set HP 4=add 5=sub 6=add% 7=sub%) |
+||Byte 3| unknown (always 1?) |
+||Byte 5| party member? |
+||Word 8| amount (see modes) |
+||||
+| 0x01 || change magic points |
+||Byte 2| mode (0=empty 1=fill 2=? 3=set MP 4=add 5=sub 6=add% 7=sub%) |
+||Byte 3| unknown (always 1?) |
+||Byte 5| party member? |
+||Word 8| amount (see modes) |
+||||
+| 0x05 || change status |
+||Byte 2| mode (0=on 1=off) |
+||Byte 5| party member? |
+||Word 8| status type (0=uncunsious 1=poison 2=ill 3=exhausted 4=paralyzed 5=fleeing 
+6=intox 7=blind 8=panicking 9=asleep 10=insane 11=irritated) |
+||||
+
 h3. Change icon
  * make in-game changes to various graphics and NPCs
 
