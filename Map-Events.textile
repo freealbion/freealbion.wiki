@@ -224,11 +224,86 @@ word 8: Merchant data (if byte 1=07 or 09)
 h3. Query 
  * a conditional check for event branching
 
-<pre><code>byte 1: query type (0=check temporary switch, 14=check choice, 1F=window with two choices)
-word 6: switch id (if byte 1=00) / window text id (if byte 1=1F)
-word 8: next event (if switch is true / if second choice)
-next event: next event (if switch is false / if first choice)
-</code></pre>
+| *Byte 1* | *Value* | *Description* |
+| 0x00 || check temporary switch |
+||Word 6| switch id |
+||Word 8| TRUE event |
+||next e| FALSE event |
+||||
+| 0x05 || check party for member presence |
+||Word 6| character id |
+||Word 8| FALSE event |
+||next e| TRUE event |
+||||
+| 0x06 || check party inv for item presence |
+||Byte 2| unknown (check method? this affects TRUE\FALSE outcome) |
+||Byte 3| Minimum amount? |
+||Word 6| item id |
+||||
+| 0x07 || check used item id |
+||Word 6| item id |
+||Word 8| FALSE event |
+||next e| TRUE event |
+||||
+| 0x09 || check if there's room in party's inventory |
+||Word 8| FALSE event |
+||next e| TRUE event |
+||||
+| 0x0E || check for NPC activation |
+||Word 6| map NPC id |
+||Word 8| FALSE event |
+||next e| TRUE event |
+||||
+| 0x0F || check if party has sufficient gold |
+||Byte 2| unknown (check method? this affects TRUE\FALSE outcome) |
+||Byte 3| unknown |
+||Word 6| amount |
+||||
+| 0x11 || check random call |
+||Byte 2| unknown |
+||Byte 3| unknown |
+||Word 6| value (50 = 50% chance of TRUE) |
+||Word 8| FALSE event |
+||next e| TRUE event |
+||||
+| 0x14 || check examine\manipulate etc. |
+||Word 6| check (1=examine 2=manipulate 3=speak 4=use item) |
+||Word 8| FALSE event |
+||next e| TRUE event |
+||||
+| 0x15 || check if party member is conscious |
+||Word 6| character id |
+||Word 8| FALSE event |
+||next e| TRUE event |
+||||
+| 0x1A || check if a certain character is party leader |
+||Byte 2| unknown |
+||Word 6| character id |
+||Word 8| FALSE event |
+||next e| TRUE event |
+||||
+| 0x1C || check ticker |
+||Byte 2| unknown (check method? this affects TRUE\FALSE outcome) |
+||Byte 3| value |
+||Word 6| ticker id |
+||||
+| 0x1D || check current map id |
+||Byte 2| unknown (check method? this affects TRUE\FALSE outcome) |
+||Word 6| map id |
+||||
+| 0x1F || sends query to the player |
+||Word 6| message id |
+||Word 8| FALSE event |
+||next e| TRUE event |
+||||
+| 0x23 || check if demo version? |
+||Word 8| FALSE event |
+||next e| TRUE event |
+||||
+| 0x2B || number input (0-9999) |
+||Byte 2| unknown (check method? this affects TRUE\FALSE outcome) |
+||Word 6| value to check for |
+||||
 
 h3. Script 
  * executes a script
