@@ -357,8 +357,7 @@ h3. Simple chest
  * gives you an item
 
 <pre><code>word 6: item id
-word 8: could be the amount, for stackable items?
-</code></pre>
+word 8: amount</code></pre>
 
 h3. Text 
  * outputs a text
