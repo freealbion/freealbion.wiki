@@ -228,12 +228,12 @@ h3. Query
 | 0x00 || check temporary switch |
 ||Word 6| switch id |
 ||Word 8| TRUE event |
-||next e| FALSE event |
+||Next event| FALSE event |
 ||||
 | 0x05 || check party for member presence |
 ||Word 6| character id |
 ||Word 8| FALSE event |
-||next e| TRUE event |
+||Next event| TRUE event |
 ||||
 | 0x06 || check party inventory for item |
 ||Byte 2| unknown (check method? this affects TRUE\FALSE outcome) |
@@ -243,16 +243,16 @@ h3. Query
 | 0x07 || check used item id |
 ||Word 6| item id |
 ||Word 8| FALSE event |
-||next e| TRUE event |
+||Next event| TRUE event |
 ||||
 | 0x09 || check if there's room in party's inventory |
 ||Word 8| FALSE event |
-||next e| TRUE event |
+||Next event| TRUE event |
 ||||
 | 0x0E || check for NPC activation |
 ||Word 6| map NPC id |
 ||Word 8| FALSE event |
-||next e| TRUE event |
+||Next event| TRUE event |
 ||||
 | 0x0F || check if party has sufficient gold |
 ||Byte 2| unknown (check method? this affects TRUE\FALSE outcome) |
@@ -264,23 +264,23 @@ h3. Query
 ||Byte 3| unknown |
 ||Word 6| value (50 = 50% chance of TRUE) |
 ||Word 8| FALSE event |
-||next e| TRUE event |
+||Next event| TRUE event |
 ||||
 | 0x14 || check examine\manipulate etc. |
 ||Word 6| check (1=examine 2=manipulate 3=speak 4=use item) |
 ||Word 8| FALSE event |
-||next e| TRUE event |
+||Next event| TRUE event |
 ||||
 | 0x15 || check if party member is conscious |
 ||Word 6| character id |
 ||Word 8| FALSE event |
-||next e| TRUE event |
+||Next event| TRUE event |
 ||||
 | 0x1A || check if a certain character is party leader |
 ||Byte 2| unknown |
 ||Word 6| character id |
 ||Word 8| FALSE event |
-||next e| TRUE event |
+||Next event| TRUE event |
 ||||
 | 0x1C || check ticker |
 ||Byte 2| unknown (check method? this affects TRUE\FALSE outcome) |
@@ -294,11 +294,11 @@ h3. Query
 | 0x1F || sends query to the player |
 ||Word 6| message id |
 ||Word 8| FALSE event |
-||next e| TRUE event |
+||Next event| TRUE event |
 ||||
 | 0x23 || check if demo version? |
 ||Word 8| FALSE event |
-||next e| TRUE event |
+||Next event| TRUE event |
 ||||
 | 0x2B || number input (0-9999) |
 ||Byte 2| unknown (check method? this affects TRUE\FALSE outcome) |
