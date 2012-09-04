@@ -108,6 +108,44 @@ byte 4: 0x05 = change NPC movement type
 word 6: new value (only if byte 4=0x05 ?)
 </code></pre>
 
+| *Byte 4* | *Value* | *Description* |
+| 0x00 || change back-layer tile |
+||Byte 1| x-offset |
+||Byte 2| y-offset |
+||Byte 3| unknown |
+||Byte 5| unknown |
+||Word 6| tile id (→ ICONDAT#.XLD) |
+||||
+| 0x01 || change over-layer tile |
+||Byte 1| x-offset |
+||Byte 2| y-offset |
+||Byte 3| unknown |
+||Byte 5| unknown |
+||Word 6| tile id (→ ICONDAT#.XLD) |
+||||
+| 0x05 || change NPC movement type |
+||Byte 1| map NPC id |
+||Word 6| new movement type (0=path 1=random 2=stationary 3=follow party) |
+||||
+| 0x06 || change NPC sprite |
+||Byte 1| map NPC id |
+||Word 6| new NPC sprite id |
+||||
+| 0x08 || place tile-based object on map (overwrites all tiles within boundary) |
+||Byte 1| x-offset |
+||Byte 2| y-offset |
+||Byte 3| Unknown  |
+||Byte 5| object layers (0=null 1=back-layer 2=over-layer 3=both) |
+||Word 6| object id (→ BLKLIST0.XLD) |
+||||
+| 0x09 || place tile-based object on map (does not overwrite tiles) |
+||Byte 1| x-offset |
+||Byte 2| y-offset |
+||Byte 3| Unknown  |
+||Byte 5| object layers (0=null 1=back-layer 2=over-layer 3=both) |
+||Word 6| object id (→ BLKLIST0.XLD) |
+||||
+
 h3. Chest 
  * opens the chest screen
 
