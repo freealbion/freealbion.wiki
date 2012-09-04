@@ -117,6 +117,8 @@ h3. Change icon
 ||Byte 5| unknown |
 ||Word 6| tile id (→ ICONDAT#.XLD) |
 ||||
+| 0x02-4 || 3d-related |
+||||
 | 0x05 || change NPC movement type |
 ||Byte 1| map NPC id |
 ||Word 6| new movement type (0=path 1=random 2=stationary 3=follow party) |
