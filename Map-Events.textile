@@ -118,8 +118,8 @@ h3. Datachange
 | 0x05 || change status |
 ||Byte 2| mode (0=on 1=off) |
 ||Byte 5| party member? |
-||Word 8| status type (0=uncunsious 1=poison 2=ill 3=exhausted 4=paralyzed 5=fleeing 
-6=intox 7=blind 8=panicking 9=asleep 10=insane 11=irritated) |
+||Word 8| status type (0=uncunsious 1=poisoned 2=ill 3=exhausted 4=paralyzed 
+5=fleeing 6=intoxicated 7=blind 8=panicking 9=asleep 10=insane 11=irritated) |
 ||||
 
 h3. Change icon
