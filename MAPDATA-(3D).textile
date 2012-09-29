@@ -36,7 +36,7 @@ h2. actual map data
  * overall: x dim * y dim * 3 bytes
 
 | *Offset* | *Length* | *Name* | *Description* |
-|0|1| object/wall id | object/wall id (object if: 1 - 101; wall if: 102+) |
+|0|1| object/wall id | object/wall id (object if: 1 - 100; wall if: 101+) |
 |1|1| floor id | floor id |
 |2|1| ceiling id | ceiling id|
 
