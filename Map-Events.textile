@@ -167,6 +167,9 @@ h3. Change icon
 ||Byte 1| map NPC id |
 ||Word 6| new NPC sprite id |
 ||||
+| 0x07 || affect tile event |
+||Word 6| 30000 = disable event tile ? |
+||||
 | 0x08 || place tile-based object on map (overwrites all tiles within boundary) |
 ||Byte 1| x-offset |
 ||Byte 2| y-offset |
@@ -335,6 +338,11 @@ h3. Query
 ||||
 | 0x1F || sends query to the player |
 ||Word 6| message id |
+||Word 8| FALSE event |
+||Next event| TRUE event |
+||||
+| 0x20 || compare trigger type  |
+||Word 6| expected trigger type |
 ||Word 8| FALSE event |
 ||Next event| TRUE event |
 ||||
