@@ -367,6 +367,19 @@ h3. Simple chest
 <pre><code>word 6: item id
 word 8: amount</code></pre>
 
+
+h3. Sound
+ * Plays a sound
+
+| Byte 1 | Play mode | 0 = ?, does not seem to play the sound
+1 = global sound (no attenuation), no loop
+4 = world sound, looping |
+| Byte 2 | Sound ID| |
+| Byte 3 | ? | values between 0 and 100 |
+| Byte 4 | Volume | between 0 and 150 |
+| Byte 5 | restart probability | probability that the sound restart when looping (play mode = 4) 0-100 |
+| Word 6 | sound frequency if != 0 | |
+
 h3. Text 
  * outputs a text
 
