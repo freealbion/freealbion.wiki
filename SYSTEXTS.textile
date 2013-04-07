@@ -1,1 +1,4 @@
-To be completed.
+Text file containing all system texts with the following format :
+
+[<id>:<text>]
+
