@@ -381,9 +381,18 @@ h3. Sound
 | Word 6 | sound frequency if != 0 | |
 
 h3. Text 
- * outputs a text
+Used to display text during exploration and to control dialogs with NPCs
 
-<pre><code>byte 1: text type (0 = window, 2 = window with portrait, 6 = quickinfo)
-byte 4: portrait id
-byte 5: text id/number
-</code></pre>
+TextId is always Byte 5
+
+| *Byte 1* | *Value* | *Description* |
+| 0x00 || Text in window |
+| 0x02 || Text in window with portrait |
+|| Byte 4 | Portrait Id |
+| 0x04 || Used to add specific dialog option - WIP|
+| 0x06 || QuickInfo |
+| 0x09 || Dialog question
+Format is <pre><code><text>{BLOK<id1>}Answer1{BLOK<id2>}Answer2<...></code></pre>
+Action event of type 8 uses TextId and blockId to filter answers |
+| 0x0B || Used to redirect specific dialog options to Action 8 events - WIP|
+| 0x0D || List of default dialog options |
