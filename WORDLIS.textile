@@ -1,1 +1,5 @@
-To be completed.
+Each file in XLD contains 1500 entries, each entry is a text of 21 characters.
+
+Strangely, even if each file has 1500 entries, 1st first has words only between 0-499, 2nd file between 500-999 and 3rd file between 1000-1499. 
+
+The wordlist is used for dialogs with NPCs, during discussion, NPC texts may end with a list of "{Wordxxxx}", the index of xxxx in the word list is used by ACTION events (type 8) to start corresponding dialog.
