@@ -1,4 +1,4 @@
 Text file containing all system texts with the following format :
+<pre><code>[<id>:<text>]</code></pre>
 
-[<id>:<text>]
 
