@@ -294,6 +294,11 @@ h3. Query
 ||Word 8| FALSE event |
 ||Next event| TRUE event |
 ||||
+| 0x0A || check if sript debug mode is active. 
+used to disable periodic events |
+||Word 8| FALSE event |
+||Next event| TRUE event |
+||||
 | 0x0E || check for NPC activation |
 ||Word 6| map NPC id |
 ||Word 8| FALSE event |
@@ -343,6 +348,10 @@ h3. Query
 ||||
 | 0x20 || compare trigger type  |
 ||Word 6| expected trigger type |
+||Word 8| FALSE event |
+||Next event| TRUE event |
+||||
+| 0x22 || check is this event has already been used  |
 ||Word 8| FALSE event |
 ||Next event| TRUE event |
 ||||
