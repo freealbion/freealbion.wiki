@@ -290,7 +290,7 @@ h3. Query
 ||Word 8| FALSE event |
 ||Next event| TRUE event |
 ||||
-| 0x09 || check if there's room in party's inventory |
+| 0x09 || check if previous action was successful. used after SIMPLE_CHEST, CHEST, DOOR, ... |
 ||Word 8| FALSE event |
 ||Next event| TRUE event |
 ||||
