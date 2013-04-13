@@ -373,7 +373,9 @@ h3. Script
 h3. Simple chest 
  * gives you an item
 
-<pre><code>word 6: item id
+<pre><code>
+byte 1: unknown, maybe 1 or 2, in which case, word 6 is 0
+word 6: item id (if byte#1 == 0)
 word 8: amount</code></pre>
 
 
