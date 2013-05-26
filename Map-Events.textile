@@ -58,7 +58,7 @@ bit 8: -
 h3. event type
 
 <pre><code>00: Script
-01: Map exit
+01: Teleport party
 02: Door
 03: Chest
 04: Text
@@ -196,14 +196,15 @@ word 6: chest id (→ CHESTDT#.XLD)
 word 8: event used for traps?
 </code></pre>
 
-h3. Map exit 
- * for map transitions
+h3. Teleport party
+ * can be in the same map or to a new one
 
-<pre><code>byte 1: destination x position (if 0: keep current player x position)
+<pre><code>
+byte 1: destination x position (if 0: keep current player x position)
 byte 2: destination y position (if 0: keep current player y position)
 byte 3: direction/rotation (0: up, 1: right, 2: down, 3: left, 255: keep current orientation)
 byte 4: always 255?
-word 6: map id/number
+word 6: map id/number (if 0: stay on current map)
 </code></pre>
 
 h3. Modify 
