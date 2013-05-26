@@ -1,3 +1,35 @@
+h2. File content
+
+AutoGFX files contains map background followed by tiles icons.
+
+h3. Background 
+
+The backgroud is composed of 8x8 images grouped by blocks :
+![](http://img713.imageshack.us/img713/3882/autogfxpattern.png)
+Blocks are stored vertically first.
+A : 4x10
+B : 6x4
+C : 6x4
+D : 4x10
+E : 4x10
+F : 6x4
+G : 6x4
+H : 4x10
+I : 4x4, 4 variantes
+J : 4x4, 4 variantes
+K : 4x4, 3 variantes
+L : 4x4, 3 variantes
+M : 4x4, 5 variantes
+
+h3. walls
+
+There are 16 wall tiles, depending on the presence of a wall on the north, east, south and west walls.
+
+h3. icons
+
+After the walls, the file contains the icons (possibly animated) corresponding to the AUTOGFX types, starting by the Riddle-mouth. Icons are 16x16 images.
+The first 7 icons are composed of 4 frames.
+
 h2. AUTOGFX Types
 
 |*#*|*Name*|
