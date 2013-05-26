@@ -85,7 +85,7 @@ h2. Walls
 * Note: each wall is directly followed by its overlay data
 
 |*Offset*|*Length*|*Name*|*Description*|
-|0|1|properties|-> Wall/Floor Properties below|
+|0|1|properties|-> Wall Properties below|
 |1|3|collision|collision data|
 |4|2|texture number|texture number (-> "3DWALLS":3DWALLS)|
 |6|1|animations|#animations|
