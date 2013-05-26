@@ -56,7 +56,7 @@ h3. Floor/Ceiling Properties
 
 |*Bit*|*Effect*|
 |0|unknown|
-|1|self-illum wall (floor?)|
+|1|self-illuminating floor ?|
 |2|not walkable|
 |3|unknown|
 |4|unknown|
