@@ -6,7 +6,7 @@ h3. Background
 
 The backgroud is composed of 8x8 images grouped by blocks :
 
-"Image":http://img713.imageshack.us/img713/3882/autogfxpattern.png
+!http://freealbion.github.io/freealbion/wiki/autogfxpattern.png(AUTOGFX pattern)!
 
 Blocks are stored vertically first.
 A : 4x10
@@ -17,11 +17,11 @@ E : 4x10
 F : 6x4
 G : 6x4
 H : 4x10
-I : 4x4, 4 variantes
-J : 4x4, 4 variantes
-K : 4x4, 3 variantes
-L : 4x4, 3 variantes
-M : 4x4, 5 variantes
+I : 4x4, 4 variants
+J : 4x4, 4 variants
+K : 4x4, 3 variants
+L : 4x4, 3 variants
+M : 4x4, 5 variants
 
 h3. walls
 
