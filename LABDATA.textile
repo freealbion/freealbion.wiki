@@ -41,9 +41,9 @@ h2. Floor/Ceiling
 * Note: the texture size of all floors/ceilings is 64*64 px
 
 |*Offset*|*Length*|*Name*|*Description*|
-|0|1|Floor properties||
+|0|1|properties|-> Wall/Floor Properties below|
 |1|1|unknown|-|
-|2|1|unknown|Always 0|
+|2|1|unknown|always 0|
 |3|1|unknown|-|
 |4|1|animation|#animations|
 |5|1|unknown|always 0|
@@ -55,11 +55,11 @@ h2. Object Info (additional/actual object data)
 * Length: 2 + #object infos * 16 bytes
 
 |*Offset*|*Length*|*Name*|*Description*|
-|0|1|Properties|properties & 0x4 == 1: object is on the floor/ceiling, else: object faces the player) ?|
+|0|1|properties|properties & 0x4 == 1: object is on the floor/ceiling, else: object faces the player|
 |1|3|collision|collision data|
 |4|2|texture number|texture number (-> "3DOBJEC":3DOBJEC)|
 |6|1|animations|#animations|
-|7|1|unknown|Always 0|
+|7|1|unknown|always 0|
 |8|2|texture width|texture width|
 |10|2|texture height|texture height|
 |12|2|map x size|x-size of the object texture on the map|
@@ -71,7 +71,7 @@ h2. Walls
 * Note: each wall is directly followed by its overlay data
 
 |*Offset*|*Length*|*Name*|*Description*|
-|0|1|Wall properties||
+|0|1|properties|-> Wall/Floor Properties below|
 |1|3|collision|collision data|
 |4|2|texture number|texture number (-> "3DWALLS":3DWALLS)|
 |6|1|animations|#animations|
@@ -95,7 +95,7 @@ h3. Walls Overlays
 
 h3. Wall/Floor Properties
 
-Set of flags
+* Set of flags (1 byte)
 
 |*Bit*|*Effect*|
 |0|?|
