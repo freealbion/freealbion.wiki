@@ -1,1 +1,1 @@
-To be completed.
+Contains 'n' frames of 64x64 image. N is specified in the LABDATA file using this texture
