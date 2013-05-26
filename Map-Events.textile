@@ -150,22 +150,37 @@ h3. Datachange
 h3. Change icon
  * make in-game changes to various graphics and NPCs
 
+Except for Byte 4 == 5, bytes 1 to 3 are common to all events.
+Bytes 1 and 2 are x and y, relative or absolute depending on byte 3
+Byte 3 is composed of 2 flags : 
+(bit 0) == 0 ? absolute position, else relative position
+(bit 1) == 0 ? effect is persistent (must still be in effect when going back to this map)|
+
 | *Byte 4* | *Value* | *Description* |
 | 0x00 || change back-layer tile |
-||Byte 1| x-offset |
-||Byte 2| y-offset |
-||Byte 3| unknown |
+||Byte 1-3| position + permanent |
 ||Byte 5| unknown |
 ||Word 6| tile id (→ ICONDAT#.XLD) |
 ||||
 | 0x01 || change over-layer tile |
-||Byte 1| x-offset |
-||Byte 2| y-offset |
-||Byte 3| unknown |
+||Byte 1-3| position + permanent |
 ||Byte 5| unknown |
 ||Word 6| tile id (→ ICONDAT#.XLD) |
 ||||
-| 0x02-4 || 3d-related |
+| 0x02 || change 3D wall/object |
+||Byte 1-3| position + permanent |
+||Byte 5| unknown |
+||Word 6| wall/object index |
+||||
+| 0x03 || change 3D floor|
+||Byte 1-3| position + permanent |
+||Byte 5| unknown |
+||Word 6| floor index |
+||||
+| 0x04 || change 3D ceiling |
+||Byte 1-3| position + permanent |
+||Byte 5| unknown |
+||Word 6| ceiling index |
 ||||
 | 0x05 || change NPC movement type |
 ||Byte 1| map NPC id |
@@ -175,22 +190,23 @@ h3. Change icon
 ||Byte 1| map NPC id |
 ||Word 6| new NPC sprite id |
 ||||
-| 0x07 || affect tile event |
-||Word 6| 30000 = disable event tile ? |
+| 0x07 || change tile event chain |
+||Byte 1-3| position + permanent |
+||Word 6| event chain id. 30000 and 32000 are sometime used (disable event ?) |
 ||||
 | 0x08 || place tile-based object on map (overwrites all tiles within boundary) |
-||Byte 1| x-offset |
-||Byte 2| y-offset |
-||Byte 3| Unknown  |
+||Byte 1-3| position + permanent |
 ||Byte 5| object layers (0=null 1=back-layer 2=over-layer 3=both) |
 ||Word 6| object id (→ BLKLIST0.XLD) |
 ||||
 | 0x09 || place tile-based object on map (does not overwrite tiles) |
-||Byte 1| x-offset |
-||Byte 2| y-offset |
-||Byte 3| Unknown  |
+||Byte 1-3| position + permanent |
 ||Byte 5| object layers (0=null 1=back-layer 2=over-layer 3=both) |
 ||Word 6| object id (→ BLKLIST0.XLD) |
+||||
+| 0x07 || change tile event trigger |
+||Byte 1-3| position + permanent |
+||Word 6| trigger|
 ||||
 
 h3. Chest 
