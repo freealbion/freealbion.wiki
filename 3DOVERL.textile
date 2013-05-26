@@ -1,1 +1,1 @@
-To be completed.
+Contains an animated texture of 'n' frames. n and dimension of the texture are specified in the LABDATA file using this texture
