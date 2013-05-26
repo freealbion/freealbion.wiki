@@ -5,7 +5,9 @@ AutoGFX files contains map background followed by tiles icons.
 h3. Background 
 
 The backgroud is composed of 8x8 images grouped by blocks :
-![](http://img713.imageshack.us/img713/3882/autogfxpattern.png)
+
+"Image":http://img713.imageshack.us/img713/3882/autogfxpattern.png
+
 Blocks are stored vertically first.
 A : 4x10
 B : 6x4
