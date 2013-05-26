@@ -41,7 +41,7 @@ h2. Floor/Ceiling
 * Note: the texture size of all floors/ceilings is 64*64 px
 
 |*Offset*|*Length*|*Name*|*Description*|
-|0|1|properties|-> Wall/Floor Properties below|
+|0|1|properties|-> Floor/Ceiling Properties below|
 |1|1|unknown|-|
 |2|1|unknown|always 0|
 |3|1|unknown|-|
@@ -49,6 +49,20 @@ h2. Floor/Ceiling
 |5|1|unknown|always 0|
 |6|2|texture number|texture number (-> "3DFLOOR":3DFLOOR)|
 |8|2|unknown|-|
+
+h3. Floor/Ceiling Properties
+
+* Set of flags (1 byte)
+
+|*Bit*|*Effect*|
+|0|unknown|
+|1|self-illum wall (floor?)|
+|2|not walkable|
+|3|unknown|
+|4|unknown|
+|5|walkable|
+|6|grayed ?|
+|7|floor using self-illuminating colors ?|
 
 h2. Object Info (additional/actual object data)
 * First 2 bytes: amount of object info entries
@@ -82,6 +96,20 @@ h2. Walls
 |12|2|texture height|texture height|
 |14|2|overlay count|amount of overlays|
 
+h3. Wall Properties
+
+* Set of flags (1 byte)
+
+|*Bit*|*Effect*|
+|0|unknown|
+|1|self-illuminating wall|
+|2|write overlay 0x00 bytes|
+|3|unknown|
+|4|unknown|
+|5|alpha-tested|
+|6|transparent|
+|7|wall using self-illuminating colors ?|
+
 h3. Walls Overlays
 
 |*Offset*|*Length*|*Name*|*Description*|
@@ -92,17 +120,3 @@ h3. Walls Overlays
 |6|2|x-offset|x-offset on the wall texture|
 |8|2|texture width|texture width|
 |10|2|texture height|texture height|
-
-h3. Wall/Floor Properties
-
-* Set of flags (1 byte)
-
-|*Bit*|*Effect*|
-|0|?|
-|1|self-illum wall|
-|2|not walkable|
-|3|?|
-|4|?|
-|5|walkable ( alpha ? )|
-|6|grayed ?|
-|7|wall/floor using self-illum colors ?|
