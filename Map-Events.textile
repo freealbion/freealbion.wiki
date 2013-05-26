@@ -243,6 +243,10 @@ h3. Modify
 ||Byte 2| 0=empty 1=fill 2=unknown 3=set amount 4=add 5=sub 6=add% 7=sub% |
 ||Word 6| amount |
 ||||
+| 0x12 || change time |
+||Byte 2| 0=empty 1=fill 2=unknown 3=set amount 4=add 5=sub 6=add% 7=sub% |
+||Word 6| amount |
+||||
 | 0x1A || sets party leader |
 ||Byte 2| unknown |
 ||Word 6| party member id |
@@ -400,10 +404,13 @@ TextId is always Byte 5
 | 0x00 || Text in window |
 | 0x02 || Text in window with portrait |
 || Byte 4 | Portrait Id |
-| 0x04 || Used to add specific dialog option - WIP|
+| 0x02 || Text in window with NPC portrait |
+|| Byte 4 | Portrait Id |
+| 0x04 || Used to add specific dialog option|
 | 0x06 || QuickInfo |
 | 0x09 || Dialog question
 Format is <pre><code><text>{BLOK<id1>}Answer1{BLOK<id2>}Answer2<...></code></pre>
 Action event of type 8 uses TextId and blockId to filter answers |
-| 0x0B || Used to redirect specific dialog options to Action 8 events - WIP|
+| 0x0B || Used to redirect specific dialog options to Action 8 events ?|
+| 0x0C || Add default dialog option |
 | 0x0D || List of default dialog options |
