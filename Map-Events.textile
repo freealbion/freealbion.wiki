@@ -58,7 +58,7 @@ bit 8: -
 h3. event type
 
 <pre><code>00: Script
-01: Teleport party
+01: Map exit
 02: Door
 03: Chest
 04: Text
@@ -220,7 +220,7 @@ word 6: chest id (→ CHESTDT#.XLD)
 word 8: event used for traps?
 </code></pre>
 
-h3. Teleport party
+h3. Map exit (Teleport party)
  * can be in the same map or to a new one
 
 <pre><code>
