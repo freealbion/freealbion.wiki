@@ -121,6 +121,14 @@ h3. Datachange
 ||Word 8| status type (0=uncunsious 1=poisoned 2=ill 3=exhausted 4=paralyzed 
 5=fleeing 6=intoxicated 7=blind 8=panicking 9=asleep 10=insane 11=irritated) |
 ||||
+| 0x07 || add language |
+||Byte 2| mode (0=off 1=on) |
+||Byte 5| party member? |
+||Word 8| language id |
+||||
+| 0x08 || add xp |
+||Word 8| amount |
+||||
 | 0x13 || recieve \ remove item |
 ||Byte 2| mode (0=empty 1=fill 2=? 3=set amount 4=add 5=sub 6=add% 7=sub%) |
 ||Byte 3| unknown |
