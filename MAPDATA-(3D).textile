@@ -10,7 +10,7 @@ h2. header
 |6|1| labdata | labdata id |
 |7|1| unknown | unknown |
 |8|1| palette | map palette (0x01 - 0x38) |
-|9|1| unknown | unknown |
+|9|1| sound? | possibly the wavelib index (-1) |
 
 h2. NPC/monster data 
  * 10 bytes per NPC/monster
