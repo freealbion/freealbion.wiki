@@ -7,19 +7,31 @@ h2. Header
 (TODO: figure out how it actually influences the scale)|
 |2|1|camera height|height/y-offset of the camera/player on the map|
 |3|1|camera target height|camera look-at value?|
-|4|2|unknown|-|
+|4|2|Unused|-|
 |6|1|background|background of the map (-> "3DBCKGR":3DBCKGR)|
-|7|3|unknown|-|
-|10|1|fog distance|amount of tiles when the fog starts (should be lower than _max visible tiles_)|
-|11|13|unknown|-|
+|7|1|Unused|-|
+|8|1|background Y-position|-|
+|9|1|Unused|-|
+|10|2|fog distance|amount of tiles when the fog starts (should be lower than _max visible tiles_)|
+|12|2|Fog Red value|-|
+|14|2|Fog Green value|-|
+|16|2|Fog Blue value|-|
+|18|1|Unknown|-|
+|19|1|Unused|-|
+|20|1|Background colour -> palette index|-|
+|21|1|Unused|-|
+|22|1|Unknown|-|
+|23|1|Fog mode (0-3)|-|
 |24|1|max light strength|max light strength|
 |25|1|unknown|-|
 |26|1|map scale #2|influences the x/y scaling of the map tiles/textures (-> map scale #1)|
-|27|3|unknown|-|
+|27|1|unused|-|
+|28|1|Background tile amount|-|
+|29|1|unused|-|
 |30|1|max visible tiles|viewing distance / how many tiles the player can see|
-|31|3|unknown|-|
-|34|1|lighting|lighting?|
-|35|3|unknown|-|
+|31|3|unused|-|
+|34|2|lighting|lighting?|
+|36|2|unused|-|
 
 h2. Objects
 * First 2 bytes: amount of object entries
