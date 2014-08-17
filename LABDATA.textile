@@ -2,9 +2,8 @@ h2. Header
 * Length: 38 bytes
 
 |*Offset*|*Length*|*Name*|*Description*|
-|0|1|Wall height #1 |smaller units, 255 = 1 floor-height|-|
-|1|1|Wall height #2 |number of floors|-|
-(TODO: figure out how it actually influences the scale)|
+|0|1|Wall height #1 |Small units, 255 = 1 floor-height|
+|1|1|Wall height #2 |Big units, # of floors|
 |2|1|camera height|height/y-offset of the camera/player on the map|
 |3|1|camera target height|camera look-at value?|
 |4|2|Unused|-|
