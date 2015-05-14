@@ -13,7 +13,7 @@ h2. Header
 |16|2|fog blue value|-|
 |18|1|unknown|-|
 |19|1|unused|-|
-|20|1|background colour -> palette index|-|
+|20|1|background color|palette index|
 |21|1|unused|-|
 |22|2|fog mode|?|
 |24|2|max light strength|max light strength|
@@ -21,7 +21,7 @@ h2. Header
 |28|2|background tile amount|-|
 |30|2|max visible tiles|viewing distance / how many tiles the player can see|
 |32|2|unused|-|
-|34|2|lighting|lighting, |
+|34|2|lighting|lighting, multiplied with data @0xFAD66 and divided by 100, not entirely sure how being used|
 |36|2|unused|-|
 
 h2. Objects
