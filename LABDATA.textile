@@ -2,34 +2,26 @@ h2. Header
 * Length: 38 bytes
 
 |*Offset*|*Length*|*Name*|*Description*|
-|0|1|Wall height #1 |Small units, 255 = 1 floor-height|
-|1|1|Wall height #2 |Big units, # of floors|
-|2|1|camera height|height/y-offset of the camera/player on the map|
-|3|1|camera target height|camera look-at value?|
-|4|2|Unused|-|
-|6|1|background|background of the map (-> "3DBCKGR":3DBCKGR)|
-|7|1|Unused|-|
-|8|1|background Y-position|-|
-|9|1|Unused|-|
+|0|2|wall height (scale #1)|relative wall height, 255 corresponding to one floor height?|
+|2|2|camera height|height/y-offset of the camera/player on the map, computed as "(camera_height << 16) + 0xA5", but also used as-is/16-bit|
+|4|2|unused|-|
+|6|2|background|background of the map (-> "3DBCKGR":3DBCKGR)|
+|8|2|background y-position|max(1096 - (y_position >> 16), 0)|
 |10|2|fog distance|amount of tiles when the fog starts (should be lower than _max visible tiles_)|
-|12|2|Fog Red value|-|
-|14|2|Fog Green value|-|
-|16|2|Fog Blue value|-|
-|18|1|Unknown|-|
-|19|1|Unused|-|
-|20|1|Background colour -> palette index|-|
-|21|1|Unused|-|
-|22|1|Unknown|-|
-|23|1|Fog mode (0-3)|-|
-|24|1|max light strength|max light strength|
-|25|1|unknown|-|
-|26|1|map scale #2|influences the x/y scaling of the map tiles/textures (-> map scale #1)|
-|27|1|unused|-|
-|28|1|Background tile amount|-|
-|29|1|unused|-|
-|30|1|max visible tiles|viewing distance / how many tiles the player can see|
-|31|3|unused|-|
-|34|2|lighting|lighting?|
+|12|2|fog red value|-|
+|14|2|fog green value|-|
+|16|2|fog blue value|-|
+|18|1|unknown|-|
+|19|1|unused|-|
+|20|1|background colour -> palette index|-|
+|21|1|unused|-|
+|22|2|fog mode|?|
+|24|2|max light strength|max light strength|
+|26|2|wall width (scale #2)|relative wall width, used as (1 << wall_width), always >= 128 and <= 1024|
+|28|2|background tile amount|-|
+|30|2|max visible tiles|viewing distance / how many tiles the player can see|
+|32|2|unused|-|
+|34|2|lighting|lighting, |
 |36|2|unused|-|
 
 h2. Objects
