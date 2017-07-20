@@ -1,0 +1,1 @@
+see https://github.com/freealbion/freealbion/blob/master/src/ui/bin_graphics.cpp#L114 for list of gfx offsets/sizes; also note https://github.com/freealbion/freealbion/issues/2
