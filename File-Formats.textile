@@ -51,6 +51,7 @@ h2. Files
 | |"SAVEGAME":SAVEGAME|savegame|
 | |"SCRIPT":SCRIPT|scripts|
 | |"SPELLDAT":SPELLDAT|spell properties|
+| |"MAIN.EXE":MAIN.EXE|misc gfx (near the end of the file)|
 ||||
 | _Other Gfx Files_ |||
 | |"COMBACK":COMBACK|combat backgrounds|
